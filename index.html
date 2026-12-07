@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Understand your rights, explore reliable legal information, and find legal help.">
+    <title>Know Your Rights</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav aria-label="Main navigation">
+        <div class="logo">Know Your Rights</div>
+        <div class="nav-links">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="#topics">Know Your Rights</a>
+            <a href="pages/find-lawyer.html">Find a Lawyer</a>
+            <a href="pages/resources.html">Resources</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">LEGAL INFORMATION • MADE SIMPLE</p>
+            <h1>Know your rights.<br>Know your next step.</h1>
+            <p class="hero-text">Understand the law, find trustworthy resources, and connect with legal help when you need it.</p>
+            <div class="hero-buttons">
+                <button type="button" onclick="document.getElementById('topics').scrollIntoView({behavior:'smooth'})">Explore Your Rights</button>
+                <button type="button" class="secondary-button" onclick="window.location.href='pages/find-lawyer.html'">Find a Lawyer</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="topics" id="topics">
+            <h2>What do you need help with?</h2>
+            <p class="section-description">Choose a topic to start learning about your rights.</p>
+            <div class="topic-grid">
+                <a href="pages/immigration.html" class="topic-card"><h3>Immigration</h3><p>Learn about immigration laws, processes, and resources.</p></a>
+                <a href="pages/housing.html" class="topic-card"><h3>Housing</h3><p>Understand tenant rights, housing laws, and protections.</p></a>
+                <a href="pages/employment.html" class="topic-card"><h3>Employment</h3><p>Learn about workplace rights and employment protections.</p></a>
+                <a href="pages/family-law.html" class="topic-card"><h3>Family Law</h3><p>Explore legal information about families and relationships.</p></a>
+                <a href="pages/criminal-law.html" class="topic-card"><h3>Criminal Law</h3><p>Learn about legal processes, rights, and protections.</p></a>
+                <a href="pages/constitutional-rights.html" class="topic-card"><h3>Constitutional Rights</h3><p>Explore fundamental rights protected by the Constitution.</p></a>
+            </div>
+        </section>
+    </main>
+    <footer><p>Know Your Rights © 2026</p><p>General educational information only. Not legal advice.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
